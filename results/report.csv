@@ -1,0 +1,2 @@
+vegetation_pixels_before,vegetation_pixels_after,absolute_loss_pixels,loss_percent,lost_patches_count,lost_patches_mean_area,limiar_otsu
+152580,9520,143060,93.76,637,24.46,0.7168

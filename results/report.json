@@ -1,0 +1,9 @@
+{
+    "vegetation_pixels_before": 152580,
+    "vegetation_pixels_after": 9520,
+    "absolute_loss_pixels": 143060,
+    "loss_percent": 93.76,
+    "lost_patches_count": 637,
+    "lost_patches_mean_area": 24.46,
+    "limiar_otsu": 0.7168
+}
